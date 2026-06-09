@@ -1,0 +1,1 @@
+# horror-qr-support
